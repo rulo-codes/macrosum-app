@@ -1,0 +1,159 @@
+{
+  "foods": {
+    "food": [
+      {
+        "food_description": "Per 100g - Calories: 52kcal | Fat: 0.17g | Carbs: 13.81g | Protein: 0.26g",
+        "food_id": "35718",
+        "food_name": "Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/usda/apples"
+      },
+      {
+        "food_description": "Per 100g - Calories: 52kcal | Fat: 0.17g | Carbs: 13.81g | Protein: 0.26g",
+        "food_id": "1902657",
+        "food_name": "Honeycrisp Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-honeycrisp"
+      },
+      {
+        "food_description": "Per 99g - Calories: 51kcal | Fat: 0.17g | Carbs: 13.67g | Protein: 0.26g",
+        "food_id": "568597",
+        "food_name": "Gala Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-gala"
+      },
+      {
+        "brand_name": "Cosmic Crisp",
+        "food_description": "Per 1 apple - Calories: 100kcal | Fat: 0.50g | Carbs: 24.00g | Protein: 0.00g",
+        "food_id": "44911664",
+        "food_name": "Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/cosmic-crisp/apple"
+      },
+      {
+        "food_description": "Per 99g - Calories: 51kcal | Fat: 0.17g | Carbs: 13.67g | Protein: 0.26g",
+        "food_id": "561206",
+        "food_name": "Fuji Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-fuji"
+      },
+      {
+        "brand_name": "Michigan Apples",
+        "food_description": "Per 1 large apple - Calories: 130kcal | Fat: 0.00g | Carbs: 34.00g | Protein: 1.00g",
+        "food_id": "8374091",
+        "food_name": "Gala Apples",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/michigan-apples/gala-apples"
+      },
+      {
+        "food_description": "Per 100g - Calories: 52kcal | Fat: 0.17g | Carbs: 13.81g | Protein: 0.26g",
+        "food_id": "552071",
+        "food_name": "Pink Lady Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-pink-lady"
+      },
+      {
+        "food_description": "Per 100g - Calories: 52kcal | Fat: 0.17g | Carbs: 13.81g | Protein: 0.26g",
+        "food_id": "564224",
+        "food_name": "Granny Smith Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-granny-smith"
+      },
+      {
+        "food_description": "Per 101g - Calories: 53kcal | Fat: 0.17g | Carbs: 13.95g | Protein: 0.26g",
+        "food_id": "564129",
+        "food_name": "Red Delicious Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-red-delicious"
+      },
+      {
+        "brand_name": "Polar",
+        "food_description": "Per 1/2 cup - Calories: 50kcal | Fat: 0.00g | Carbs: 12.00g | Protein: 0.00g",
+        "food_id": "3042163",
+        "food_name": "Fuji Apple Slices",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/polar/fuji-apple-slices"
+      },
+      {
+        "food_description": "Per 100g - Calories: 52kcal | Fat: 0.17g | Carbs: 13.81g | Protein: 0.26g",
+        "food_id": "5367",
+        "food_name": "Apple",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apple-raw"
+      },
+      {
+        "brand_name": "Wegmans",
+        "food_description": "Per 1 medium apple - Calories: 80kcal | Fat: 0.00g | Carbs: 21.00g | Protein: 0.00g",
+        "food_id": "8549920",
+        "food_name": "McIntosh Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/wegmans/mcintosh-apple"
+      },
+      {
+        "food_description": "Per 101g - Calories: 53kcal | Fat: 0.17g | Carbs: 13.95g | Protein: 0.26g",
+        "food_id": "568586",
+        "food_name": "Golden Delicious Apples",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/generic/apples-golden-delicious"
+      },
+      {
+        "brand_name": "Envy",
+        "food_description": "Per 1 medium apple - Calories: 95kcal | Fat: 0.00g | Carbs: 25.00g | Protein: 0.50g",
+        "food_id": "23411726",
+        "food_name": "Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/envy/apple"
+      },
+      {
+        "brand_name": "America's Choice",
+        "food_description": "Per 1 large - Calories: 130kcal | Fat: 0.00g | Carbs: 34.00g | Protein: 1.00g",
+        "food_id": "939758",
+        "food_name": "Red Delicious Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/americas-choice/red-delicious-apple"
+      },
+      {
+        "brand_name": "Appeeling Fruit",
+        "food_description": "Per 2 oz - Calories: 30kcal | Fat: 0.00g | Carbs: 8.00g | Protein: 0.00g",
+        "food_id": "76982",
+        "food_name": "Apple Wedges",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/appeeling-fruit/apple-wedges"
+      },
+      {
+        "brand_name": "Weis Quality",
+        "food_description": "Per 1 apple - Calories: 65kcal | Fat: 0.21g | Carbs: 17.26g | Protein: 0.32g",
+        "food_id": "42182",
+        "food_name": "Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/weis-quality/apple"
+      },
+      {
+        "food_description": "Per 100g - Calories: 48kcal | Fat: 0.13g | Carbs: 12.76g | Protein: 0.27g",
+        "food_id": "35719",
+        "food_name": "Apples (Without Skin)",
+        "food_type": "Generic",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/usda/apples-(without-skin)"
+      },
+      {
+        "brand_name": "Wal-Mart",
+        "food_description": "Per 1 medium apple - Calories: 80kcal | Fat: 0.00g | Carbs: 22.00g | Protein: 0.00g",
+        "food_id": "4380223",
+        "food_name": "Gala Apple",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/wal-mart/gala-apple"
+      },
+      {
+        "brand_name": "Publix",
+        "food_description": "Per 1 apple - Calories: 110kcal | Fat: 0.00g | Carbs: 22.00g | Protein: 0.00g",
+        "food_id": "104924",
+        "food_name": "Red Delicious Apple (Large)",
+        "food_type": "Brand",
+        "food_url": "https://foods.fatsecret.com/calories-nutrition/publix/red-delicious-apple-(large)"
+      }
+    ],
+    "max_results": "20",
+    "page_number": "0",
+    "total_results": "2003"
+  }
+}
